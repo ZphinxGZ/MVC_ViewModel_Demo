@@ -1,0 +1,48 @@
+@* @model MvcViewModelDemo.ViewModels.SimpleFormViewModel *@
+@model List<MvcViewModelDemo.ViewModels.SimpleFormViewModel>
+
+<div class="container mt-4">
+    <h2>Simple Form</h2>
+    <form method="post" class="mb-4">
+
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input name="Name" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Age</label>
+            <input name="Age" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Submit
+        </button>
+
+    </form>
+
+    <hr />
+
+    @if (Model.Count > 0)
+    {<table class="table table-bordered table-striped">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Age</td>
+                </tr>
+            }
+        </tbody>
+
+    </table>
+}
+</div>

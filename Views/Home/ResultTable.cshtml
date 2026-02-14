@@ -1,0 +1,25 @@
+@model List<MvcViewModelDemo.ViewModels.SimpleFormViewModel>
+
+<div class="container mt-4">
+<h2>All Data</h2>
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Age</td>
+            </tr>
+        }
+    </tbody>
+</table>
+<a href="/Home/SimpleForm" class="btn btn-secondary">
+    Back to Form
+</a>
+</div>

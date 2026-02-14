@@ -1,0 +1,22 @@
+@model MvcViewModelDemo.ViewModels.SimpleFormViewModel
+
+<div class="container mt-4">
+
+<h2>Data From Another Controller</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+    </tr>
+    <tr>
+        <td>@Model.Name</td>
+        <td>@Model.Age</td>
+    </tr>
+</table>
+
+<a href="/Home/SimpleForm" class="btn btn-secondary">
+    Back
+</a>
+
+</div>
